@@ -25,5 +25,6 @@ SELECT
         ELSE 'Premium'
 	END AS category
 FROM payments
+WHERE status = 'SUCCESS'
 GROUP BY user_id
 ORDER BY total_amount DESC;
