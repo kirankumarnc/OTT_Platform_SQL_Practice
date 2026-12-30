@@ -61,4 +61,3 @@ LEFT JOIN watch_history AS wh
 	ON r.user_id = wh.user_id AND r.content_id = wh.content_id
 WHERE c.content_type = 'Movie'
 	AND wh.content_id IS NULL;
-
