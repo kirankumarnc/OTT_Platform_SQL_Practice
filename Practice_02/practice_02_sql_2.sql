@@ -41,3 +41,4 @@ WHERE u.user_id NOT IN (
     SELECT p.user_id
     FROM payments AS p
 );
+
